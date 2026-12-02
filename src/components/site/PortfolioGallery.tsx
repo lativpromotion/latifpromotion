@@ -1,6 +1,6 @@
 import { Expand } from "lucide-react";
 import { useMemo, useState } from "react";
-import { CONCEPT_CATEGORIES, PORTFOLIO, type PortfolioCategory } from "@/lib/portfolio";
+import { ALL_CONCEPTS, CONCEPT_CATEGORIES, type PortfolioCategory } from "@/lib/portfolio";
 import { cn } from "@/lib/utils";
 import { Lightbox, itemAlt } from "./Lightbox";
 
@@ -10,7 +10,7 @@ export function PortfolioGallery() {
   const [filter, setFilter] = useState<Filter>("All");
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  const items = useMemo(() => (filter === "All" ? PORTFOLIO : PORTFOLIO.filter((p) => p.category === filter)), [filter]);
+  const items = useMemo(() => (filter === "All" ? ALL_CONCEPTS : ALL_CONCEPTS.filter((p) => p.category === filter)), [filter]);
   const filters: Filter[] = ["All", ...CONCEPT_CATEGORIES];
 
   return (
@@ -52,6 +52,7 @@ export function PortfolioGallery() {
                   height={p.height}
                   className="h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"
                 />
+                <span className="absolute left-4 top-4 bg-navy/80 px-3 py-1.5 text-[0.6rem] font-medium uppercase tracking-[0.18em] text-gold backdrop-blur-sm">Concept Sample</span>
                 <span className="absolute inset-0 bg-navy/0 transition-colors duration-500 group-hover:bg-navy/25" aria-hidden="true" />
                 <span className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center border border-on-navy/40 bg-navy/60 text-on-navy opacity-0 backdrop-blur-sm transition-opacity duration-500 group-hover:opacity-100" aria-hidden="true">
                   <Expand className="h-4 w-4" />

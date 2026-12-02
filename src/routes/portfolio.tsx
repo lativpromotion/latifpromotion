@@ -58,9 +58,9 @@ function PortfolioPage() {
           <div className="mt-28 border-t border-border pt-20">
             <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
               <SectionHeading
-                eyebrow="More Promotional Formats"
-                title="Trailers, features, graphics and websites."
-                intro="Illustrative examples of the other services available."
+                eyebrow="Concept Samples"
+                title="Portfolio demonstrations across every format."
+                intro="Mockups, social posts, author websites, Goodreads graphics, reading challenges and trailer visuals, shown with invented titles and authors."
               />
               <p className="max-w-xs border-l border-gold pl-5 text-sm leading-relaxed text-muted-foreground">{PORTFOLIO_DISCLAIMER}</p>
             </div>
