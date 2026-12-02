@@ -25,6 +25,7 @@ export type Database = {
           message: string
           service: string
         }
+        ComputedFields: never
         Insert: {
           author_name?: string | null
           book_title?: string | null
