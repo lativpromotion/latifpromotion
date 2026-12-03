@@ -58,7 +58,7 @@ function PortfolioPage() {
           <div className="mt-28 border-t border-border pt-20">
             <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
               <SectionHeading
-                eyebrow="Concept Samples"
+                eyebrow="More Formats"
                 title="Portfolio demonstrations across every format."
                 intro="Mockups, social posts, author websites, Goodreads graphics, reading challenges and trailer visuals, shown with invented titles and authors."
               />
